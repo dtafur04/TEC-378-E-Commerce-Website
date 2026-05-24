@@ -1,0 +1,216 @@
+/*General resetter*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+aside {
+    width: 160px;
+    float: left;
+    height: 500px;
+}
+
+/*Sets background image of bats for the webpage*/
+body {
+    background-image: url("/images/binary_14.jpg");
+    background-repeat: repeat;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/*Box class to have the container appear in front of the background
+and make the container for the page*/
+.box {
+    width: 800px;
+    margin: 0 auto;
+    padding: 15px;
+    background-color: white;
+    border-left: 5px solid black;
+    border-right: 5px solid black;
+    border-bottom: 5px solid black;
+    box-shadow: 5px 5px 10px gray;
+}
+
+/* Header with the linear-gradient color way and matching css box models to
+match the box class*/
+header {
+    background: linear-gradient(45deg, green 0%, green 75%, green 100%);
+    color: black;
+    width: 800px;
+    margin: 20px auto;
+    margin-top: auto;
+    margin-bottom: auto;
+    padding: 15px;
+    border-left: 5px solid black;
+    border-right: 5px solid black;
+    border-top: 5px solid black;
+    border-bottom: 5px solid black;
+    box-shadow: 5px 5px 10px gray;
+    margin-bottom: auto;
+}
+
+/*Makes font size bigger than the h2*/
+header h1 {
+    font-size: 3em;
+    text-align: center;
+}
+
+header h2 {
+    text-align: center;
+}
+
+/*Sets up the image and has it floated to the left*/
+header img {
+    float: left;
+    width: 80px;
+    height: auto;
+}
+
+
+/* Main content with padding for the items inside main*/
+main {
+    clear: left;
+    padding: 15px;
+
+}
+
+main h1 {
+    font-size: 1.5em;
+    margin-left: .75em;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 1em;
+    margin-left: .75em;
+    text-align: center;
+}
+
+
+main p {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+main img {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    display: block;
+    width: 70%;
+}
+
+aside {
+    margin-top: 1px;
+    padding-top: auto;
+}
+
+#nav_menu {
+    width: 800px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+
+#nav_menu ul {
+    display: flex;
+    list-style-type: none;
+
+}
+
+#nav_menu ul li:hover>ul {
+    display: block;
+}
+
+#nav_menu ul ul {
+    display: none;
+    /*Doesn't display submenu until hover of li*/
+    position: absolute;
+    top: 100%;
+    /*Position submenu at bottom of main menu*/
+}
+
+/*The nav menu ids are dervied from the slides about creating a nav menu
+with tweaks to fix the model of the site*/
+
+#nav_menu ul ul li {
+    float: none;
+}
+
+
+#nav_menu>ul::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+#nav_menu ul li {
+    flex: 1;
+    float: left;
+    position: relative;
+}
+
+#nav_menu ul li a {
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    padding: 1em 0;
+
+}
+
+#nav_menu ul li a.current {
+    color: green;
+}
+
+
+
+main a:focus,
+a:hover {
+    color: green;
+}
+
+/*Sets color of hovering over list item to become green*/
+ul a:hover {
+    color: green;
+}
+
+a:link {
+    color: green;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+main ul {
+    text-align: center;
+}
+
+main ul li {
+    margin-bottom: 10px;
+}
+
+/* Footer with the same css box model as the header and the box class
+to match and be formatted correctly*/
+footer {
+    width: 800px;
+    text-align: center;
+    margin: 0 auto 20px;
+    padding: 15px;
+    border-left: 5px solid black;
+    border-right: 5px solid black;
+    border-bottom: 5px solid black;
+    box-shadow: 5px 5px 10px gray;
+    background: linear-gradient(45deg, green 0%, green  25%, green 100%);
+}
+
+/*Sets the W in the html to a larger size than the rest of the text*/
+.large {
+    font-size: 2em;
+}
